@@ -1,0 +1,16 @@
+{
+  "template": "gta-cannabis",
+  "fontFamily": "'Inter', 'Montserrat', sans-serif",
+  "primaryColor": "#FF6B6B",
+  "secondaryColor": "#4ECDC4",
+  "accentColor": "#FFE66D",
+  "heroType": "image",
+  "logoPath": null,
+  "heroImagePath": "/templates/gta-cannabis/hawaii-illustration-retro-comic-style.jpg",
+  "pageContent": {
+    "homeHeroTitle": "Your Premium Medical Cannabis Destination",
+    "homeHeroSubtitle": "Experience quality, compliance, and care in every product",
+    "aboutTitle": "Bold. Professional. Trusted.",
+    "aboutDescription": "We're redefining medical cannabis with a fresh, modern approach that combines street-smart style with pharmaceutical-grade quality."
+  }
+}
