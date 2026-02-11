@@ -10,6 +10,7 @@ interface HeroProps {
   heroImagePath?: string | null;
   logoPath?: string | null;
   consultationUrl: string;
+  ctaText?: string;
 }
 
 export default function Hero({
@@ -18,27 +19,40 @@ export default function Hero({
   subtitle,
   heroImagePath,
   logoPath,
-  consultationUrl
+  consultationUrl,
+  ctaText
 }: HeroProps) {
   const displayTitle = title || `Welcome to ${businessName}`;
   const displaySubtitle = subtitle || 'Premium Medical Cannabis';
-  const heroImage = heroImagePath || '/templates/gta-cannabis/hawaii-illustration-retro-comic-style.jpg';
+
+  // Ensure we have a valid path, handling empty strings or whitespace
+  const cleanPath = heroImagePath && heroImagePath.trim().length > 0 ? heroImagePath : null;
+  const heroImage = cleanPath || '/templates/gta-cannabis/gta-hero.jpg';
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Image with Retro Overlay */}
-      <div className="absolute inset-0 retro-overlay">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gray-900">
+      {/* 1. Background Image */}
+      <div className="absolute inset-0 z-0">
         <Image
           src={heroImage}
           alt="Hero Background"
           fill
-          className="object-cover"
+          className="object-cover opacity-90"
           priority
         />
       </div>
 
-      {/* Gradient Overlay for Text Readability */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/70" />
+      {/* 2. Retro Color Overlay (Mulitply Effect) */}
+      <div
+        className="absolute inset-0 z-0 opacity-60"
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 107, 107, 0.9) 0%, rgba(78, 205, 196, 0.7) 50%, rgba(255, 230, 109, 0.9) 100%)',
+          mixBlendMode: 'multiply'
+        }}
+      />
+
+      {/* 3. Dark Gradient Overlay for Text Readability */}
+      <div className="absolute inset-0 z-0 bg-gradient-to-b from-black/40 via-black/20 to-black/70" />
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-6 text-center">
@@ -92,14 +106,14 @@ export default function Hero({
         >
           <a
             href={consultationUrl}
-            className="retro-button px-10 py-4 text-lg font-bold text-white rounded-full transition-all neon-glow"
+            className="retro-button px-8 py-3 text-base font-semibold text-white rounded-full transition-all neon-glow"
             style={{ backgroundColor: '#FF6B6B' }}
           >
-            Book Consultation
+            {ctaText || 'Book Consultation'}
           </a>
           <a
             href="#about"
-            className="retro-button px-10 py-4 text-lg font-bold border-2 border-white text-white rounded-full hover:bg-white hover:text-gray-900 transition-all"
+            className="retro-button px-8 py-3 text-base font-semibold border-2 border-white text-white rounded-full hover:bg-white hover:text-gray-900 transition-all"
           >
             Learn More
           </a>

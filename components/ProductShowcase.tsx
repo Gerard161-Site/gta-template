@@ -39,7 +39,7 @@ export default function ProductShowcase({ businessName, productsUrl }: ProductSh
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section className="py-24 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
+    <section className="py-20 bg-gradient-to-br from-gray-50 to-gray-100 relative overflow-hidden">
       {/* Decorative Elements */}
       <div className="absolute top-20 right-10 float-animation">
         <Sparkles size={60} style={{ color: '#FFE66D', opacity: 0.3 }} />
@@ -95,11 +95,11 @@ export default function ProductShowcase({ businessName, productsUrl }: ProductSh
         >
           <a
             href={productsUrl}
-            className="retro-button inline-flex items-center gap-3 px-10 py-4 text-lg font-bold text-white rounded-full transition-all neon-glow"
+            className="retro-button inline-flex items-center gap-2 px-8 py-3 text-base font-semibold text-white rounded-full transition-all neon-glow"
             style={{ backgroundColor: '#4ECDC4' }}
           >
             Browse All Products
-            <ArrowRight size={24} />
+            <ArrowRight size={20} />
           </a>
         </motion.div>
       </div>

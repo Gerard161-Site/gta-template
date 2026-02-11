@@ -1,0 +1,35 @@
+{
+    "version": "1.0.0",
+    "navigation": "NavFull",
+    "sections": [
+        {
+            "type": "HeroFullScreen",
+            "id": "hero"
+        },
+        {
+            "type": "ProductShowcase",
+            "id": "product-showcase"
+        },
+        {
+            "type": "About",
+            "id": "about",
+            "config": {
+                "heading": "The Lifestyle",
+                "content": "We're redefining medical cannabis with a fresh, modern approach that combines bold design with pharmaceutical-grade quality and professional medical care."
+            }
+        },
+        {
+            "type": "ValueProps",
+            "id": "value-props"
+        },
+        {
+            "type": "CTASplit",
+            "id": "cta"
+        }
+    ],
+    "footer": "FooterFull",
+    "settings": {
+        "wrapperClass": "template-gta-cannabis",
+        "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+    }
+}

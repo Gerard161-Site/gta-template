@@ -1,72 +1,62 @@
+'use client';
+
+import './styles.css';
+
 import React from 'react';
+import { Tenant } from '@/types/client';
 import Hero from './components/Hero';
-import About from './components/About';
-import Features from './components/Features';
 import ProductShowcase from './components/ProductShowcase';
+import LifestyleSection from './components/LifestyleSection';
 import ConsultationCTA from './components/ConsultationCTA';
-import Footer from './components/Footer';
 
 interface TemplateProps {
-  tenant: {
-    businessName: string;
-    subdomain: string;
-    settings?: {
-      primaryColor?: string;
-      secondaryColor?: string;
-      accentColor?: string;
-      fontFamily?: string;
-      logoPath?: string | null;
-      heroImagePath?: string | null;
-      pageContent?: {
-        homeHeroTitle?: string;
-        homeHeroSubtitle?: string;
-        aboutTitle?: string;
-        aboutDescription?: string;
-      };
-    };
-  };
+  tenant: Tenant;
   consultationUrl: string;
   productsUrl: string;
   contactUrl: string;
+  heroImageUrl?: string | null;
+  logoUrl?: string | null;
 }
 
-export default function GTACannabisTemplate({ tenant, consultationUrl, productsUrl, contactUrl }: TemplateProps) {
-  const settings = tenant.settings || {};
+export default function GTACannabisTemplate({
+  tenant,
+  consultationUrl,
+  productsUrl,
+  contactUrl,
+  heroImageUrl,
+  logoUrl
+}: TemplateProps) {
+  const settings = (tenant.settings as any) || {};
   const pageContent = settings.pageContent || {};
 
   return (
     <div className="gta-template overflow-x-hidden">
       <Hero
         businessName={tenant.businessName}
-        title={pageContent.homeHeroTitle}
-        subtitle={pageContent.homeHeroSubtitle}
-        heroImagePath={settings.heroImagePath}
-        logoPath={settings.logoPath}
+        title={pageContent.home?.heroTitle}
+        subtitle={pageContent.home?.heroSubtitle}
+        heroImagePath={heroImageUrl || settings.heroImagePath}
+        logoPath={logoUrl || settings.logoPath}
         consultationUrl={consultationUrl}
+        ctaText={pageContent.home?.heroCtaText}
       />
-      
-      <About
-        title={pageContent.aboutTitle}
-        description={pageContent.aboutDescription}
-      />
-      
-      <Features />
-      
+
       <ProductShowcase
         businessName={tenant.businessName}
         productsUrl={productsUrl}
       />
-      
+
+      <LifestyleSection
+        businessName={tenant.businessName}
+        title={pageContent.about?.title}
+        content={pageContent.about?.content}
+      />
+
       <ConsultationCTA
         businessName={tenant.businessName}
         consultationUrl={consultationUrl}
-      />
-      
-      <Footer
-        businessName={tenant.businessName}
-        consultationUrl={consultationUrl}
-        productsUrl={productsUrl}
-        contactUrl={contactUrl}
+        title={pageContent.contact?.title}
+        description={pageContent.contact?.description}
       />
     </div>
   );
