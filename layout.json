@@ -1,35 +1,109 @@
 {
-    "version": "1.0.0",
-    "navigation": "NavFull",
-    "sections": [
-        {
-            "type": "HeroFullScreen",
-            "id": "hero"
-        },
-        {
-            "type": "ProductShowcase",
-            "id": "product-showcase"
-        },
-        {
-            "type": "About",
-            "id": "about",
-            "config": {
-                "heading": "The Lifestyle",
-                "content": "We're redefining medical cannabis with a fresh, modern approach that combines bold design with pharmaceutical-grade quality and professional medical care."
-            }
-        },
-        {
-            "type": "ValueProps",
-            "id": "value-props"
-        },
-        {
-            "type": "CTASplit",
-            "id": "cta"
-        }
-    ],
-    "footer": "FooterFull",
-    "settings": {
-        "wrapperClass": "template-gta-cannabis",
-        "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+  "version": "1.0.0",
+  "navigation": "NavFull",
+  "sections": [
+    {
+      "type": "HeroFullScreen",
+      "id": "hero",
+      "config": {
+        "title": "Your Medical Cannabis Journey Starts Here",
+        "subtitle": "Bold. Professional. Trusted.",
+        "description": "Consult with qualified doctors and receive personalized cannabis prescriptions delivered to your door. Modern medicine meets street-smart style.",
+        "textAlign": "center",
+        "heroType": "gradient-image",
+        "ctaText": "Get Started",
+        "secondaryCtaText": "Browse Products",
+        "secondaryCtaHref": "/products"
+      }
+    },
+    {
+      "type": "ProductShowcase",
+      "id": "product-showcase",
+      "config": {
+        "heading": "The Collection",
+        "subtitle": "Premium products, curated for impact",
+        "categories": [
+          {
+            "title": "Flower",
+            "description": "Premium hand-trimmed bud in exclusive strains.",
+            "href": "/products?category=flower"
+          },
+          {
+            "title": "Oils & Tinctures",
+            "description": "Full-spectrum extracts with precise dosing.",
+            "href": "/products?category=oils"
+          },
+          {
+            "title": "Edibles",
+            "description": "Precision-dosed for consistent, controlled relief.",
+            "href": "/products?category=edibles"
+          },
+          {
+            "title": "Concentrates",
+            "description": "High-potency extracts for experienced users.",
+            "href": "/products?category=concentrates"
+          }
+        ]
+      }
+    },
+    {
+      "type": "About",
+      "id": "about",
+      "config": {
+        "heading": "The Lifestyle",
+        "content": "We're redefining medical cannabis with a fresh, modern approach that combines bold design with pharmaceutical-grade quality and professional medical care.",
+        "imageUrl": "assets/gta-hero.jpg",
+        "stats": [
+          { "value": "5K+", "label": "Happy Customers" },
+          { "value": "100+", "label": "Products Available" },
+          { "value": "4.8", "label": "Average Rating" }
+        ]
+      }
+    },
+    {
+      "type": "ValueProps",
+      "id": "value-props",
+      "config": {
+        "heading": "Why We're Different",
+        "subtitle": "Street-smart style meets pharmaceutical-grade quality",
+        "items": [
+          {
+            "title": "Bold & Modern",
+            "description": "Street-smart style meets pharmaceutical-grade quality.",
+            "icon": "Zap"
+          },
+          {
+            "title": "Fast Delivery",
+            "description": "Quick, discreet shipping with real-time tracking.",
+            "icon": "Truck"
+          },
+          {
+            "title": "Expert Care",
+            "description": "Professional medical consultations available 24/7.",
+            "icon": "Heart"
+          },
+          {
+            "title": "Trusted Quality",
+            "description": "Lab-tested products with full compliance certification.",
+            "icon": "Shield"
+          }
+        ]
+      }
+    },
+    {
+      "type": "CTASplit",
+      "id": "cta",
+      "config": {
+        "heading": "Ready to Level Up?",
+        "subtitle": "Three simple steps to your prescription",
+        "ctaText": "Start Now — It's Free",
+        "imageUrl": "assets/gta-hero.jpg"
+      }
     }
+  ],
+  "footer": "FooterFull",
+  "settings": {
+    "wrapperClass": "template-gta-cannabis",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
+  }
 }

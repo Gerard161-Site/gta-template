@@ -8,7 +8,7 @@
   "fontFamily": "'Inter', 'Montserrat', sans-serif",
   "designSystem": {
     "colors": {
-      "retro-coral": {
+      "primary-scale": {
         "50": "0 100% 97%",
         "100": "0 95% 92%",
         "200": "0 90% 82%",
@@ -19,42 +19,6 @@
         "700": "0 58% 50%",
         "800": "0 55% 40%",
         "900": "0 52% 30%"
-      },
-      "retro-teal": {
-        "50": "176 70% 97%",
-        "100": "176 65% 92%",
-        "200": "176 60% 82%",
-        "300": "176 58% 72%",
-        "400": "176 56% 62%",
-        "500": "176 54% 56%",
-        "600": "176 52% 46%",
-        "700": "176 50% 36%",
-        "800": "176 48% 26%",
-        "900": "176 45% 16%"
-      },
-      "retro-yellow": {
-        "50": "48 100% 97%",
-        "100": "48 100% 92%",
-        "200": "48 100% 82%",
-        "300": "48 100% 72%",
-        "400": "48 100% 65%",
-        "500": "48 100% 58%",
-        "600": "48 90% 50%",
-        "700": "48 80% 42%",
-        "800": "48 70% 34%",
-        "900": "48 60% 26%"
-      },
-      "retro-purple": {
-        "50": "270 70% 97%",
-        "100": "270 65% 92%",
-        "200": "270 60% 82%",
-        "300": "270 55% 72%",
-        "400": "270 50% 66%",
-        "500": "270 48% 60%",
-        "600": "270 46% 50%",
-        "700": "270 44% 40%",
-        "800": "270 42% 30%",
-        "900": "270 40% 20%"
       },
       "primary": "0 58% 71%",
       "secondary": "176 54% 56%",
@@ -159,7 +123,7 @@
     {
       "title": "Fast Delivery",
       "description": "Quick, discreet shipping with real-time tracking",
-      "icon": "Rocket"
+      "icon": "Truck"
     },
     {
       "title": "Expert Care",
@@ -203,7 +167,7 @@
     }
   },
   "footer": {
-    "copyright": "© {year} {businessName}. All rights reserved.",
+    "tagline": "Bold. Professional. Trusted.",
     "disclaimer": "Medical cannabis should only be used under the guidance of a qualified healthcare professional. This product is not intended to diagnose, treat, cure, or prevent any disease.",
     "sections": [
       {
