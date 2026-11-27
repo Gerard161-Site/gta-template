@@ -52,7 +52,7 @@
       "config": {
         "heading": "The Lifestyle",
         "content": "We're redefining medical cannabis with a fresh, modern approach that combines bold design with pharmaceutical-grade quality and professional medical care.",
-        "imageUrl": "assets/gta-hero.jpg",
+        "imageUrl": "gta-hero.jpg",
         "stats": [
           { "value": "5K+", "label": "Happy Customers" },
           { "value": "100+", "label": "Products Available" },
@@ -97,7 +97,7 @@
         "heading": "Ready to Level Up?",
         "subtitle": "Three simple steps to your prescription",
         "ctaText": "Start Now — It's Free",
-        "imageUrl": "assets/gta-hero.jpg"
+        "imageUrl": "gta-hero.jpg"
       }
     }
   ],
